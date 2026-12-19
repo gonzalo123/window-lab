@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061612">
+  <title>Window Lab · Desktop automation from screenshots</title>
+  <meta name="description" content="Watch a 70-second animation of Window Lab using Calculator and TextEdit, one screenshot at a time.">
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; min-height: 100svh; padding: 3vw; display: grid; place-items: center;
+           background: #061612; color: #f3fbf7; font: 1rem/1.5 system-ui, sans-serif }
+    main { width: min(100%, 1120px, max(620px, calc((100svh - 160px) * 16 / 9))); min-width: 0 }
+    header, footer { display: flex; align-items: baseline; flex-wrap: wrap;
+                     justify-content: space-between; gap: .3rem 1rem; padding: 1rem 0 }
+    h1 { font-size: 1.5rem; letter-spacing: -.04em; margin: 0 }
+    span, footer { color: #b7cec5; font-size: .95rem }
+    video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000;
+            border-radius: .65rem; outline: 1px solid #ffffff24 }
+    a { color: #97f9cd; text-underline-offset: .22em }
+    a:hover, a:focus-visible { color: white }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Window Lab</h1>
+      <span>Calculator to TextEdit · Remotion animation · 1:10</span>
+    </header>
+    <video controls playsinline preload="metadata" poster="poster.jpg" aria-label="Window Lab calculates the cost of 48 licenses and writes the result in TextEdit">
+      <source src="window-lab.mp4" type="video/mp4">
+      <a href="window-lab.mp4">Open the MP4</a>
+    </video>
+    <footer>
+      <a href="https://github.com/gonzalo123/window-lab#readme">Read the article on GitHub</a>
+      <a href="https://github.com/gonzalo123/window-lab/releases/download/v0.1.0/window-lab.mp4">Download in Full HD (32 MB)</a>
+    </footer>
+  </main>
+</body>
+</html>
