@@ -1,6 +1,6 @@
 # Can an AI Agent Control a Desktop App Just by Looking at It?
 
-**Window Lab** · [Gonzalo Ayuso](https://gonzalo123.com/) · [Setup](docs/setup.md) · [Watch the demo](docs/assets/window-lab.mp4) · [Chess in Safari](https://www.youtube.com/watch?v=kF68iMSoqwA)
+**Window Lab** · [Gonzalo Ayuso](https://gonzalo123.com/) · [Setup](docs/setup.md) · [Watch the demo](https://gonzalo123.github.io/window-lab/) · [Chess in Safari](https://www.youtube.com/watch?v=kF68iMSoqwA)
 
 It took me 14 seconds and nine calls to Amazon Bedrock to multiply 137 by 24.
 
@@ -22,9 +22,9 @@ I called the PoC **Window Lab**. A Rust client captures one window and sends the
 
 I made this [animation with Remotion](video/) to show how it works across two applications. In this example the agent uses Calculator to work out the cost of 48 licenses at $125 each and writes the result in TextEdit.
 
-[![Window Lab multiplying 48 by 125 in Calculator](docs/assets/window-lab.gif)](docs/assets/window-lab.mp4)
+[![Window Lab multiplying 48 by 125 in Calculator](docs/assets/window-lab.gif)](https://gonzalo123.github.io/window-lab/)
 
-[Watch the full 70-second animation with sound](docs/assets/window-lab.mp4)
+[Watch the full 70-second animation with sound](https://gonzalo123.github.io/window-lab/)
 
 ## What does a click return?
 
