@@ -1,0 +1,10 @@
+*
+!src/
+!package.json
+!pnpm-lock.yaml
+!pnpm-workspace.yaml
+!index.html
+!vite.config.ts
+!tsconfig.json
+!nginx.conf
+**/*.test.tsx

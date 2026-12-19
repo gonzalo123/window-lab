@@ -1,0 +1,13 @@
+services:
+  backend:
+    build:
+      secrets: [proxy_ca]
+    secrets: [proxy_ca]
+    environment:
+      AWS_CA_BUNDLE: /run/secrets/proxy_ca
+  web:
+    build:
+      secrets: [proxy_ca]
+secrets:
+  proxy_ca:
+    file: ${PROXY_CA_FILE:?Set PROXY_CA_FILE to a PEM CA bundle}

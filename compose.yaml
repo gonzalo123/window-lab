@@ -1,0 +1,23 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "127.0.0.1:8765:8765"
+    environment:
+      - AWS_REGION
+      - AWS_ACCESS_KEY_ID
+      - AWS_SECRET_ACCESS_KEY
+      - AWS_SESSION_TOKEN
+      - MODEL_ID
+      - MAX_ACTIONS
+      - MAX_CALLS
+      - TASK_SECONDS
+      - WEB_SECRET
+      - DESKTOP_SECRET
+      - AWS_EC2_METADATA_DISABLED=true
+  web:
+    build: ./frontend
+    depends_on:
+      - backend
+    ports:
+      - "127.0.0.1:5173:5173"

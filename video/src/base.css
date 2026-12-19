@@ -1,0 +1,87 @@
+@font-face {
+	font-family: Inter;
+	font-weight: 100 900;
+	src: url("@fontsource-variable/inter/files/inter-latin-wght-normal.woff2");
+}
+@font-face {
+	font-family: Mono;
+	font-weight: 500;
+	src: url("@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2");
+}
+* {
+	box-sizing: border-box;
+}
+.film {
+	color: #f3faf6;
+	background: #071612;
+	font:
+		500 32px Inter,
+		sans-serif;
+	letter-spacing: -0.032em;
+	overflow: hidden;
+}
+.mono {
+	font:
+		500 22px Mono,
+		monospace;
+	letter-spacing: -0.03em;
+}
+.row {
+	display: flex;
+	align-items: center;
+}
+.middle {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.column {
+	display: flex;
+	flex-direction: column;
+}
+.cover {
+	position: absolute;
+	inset: 0;
+}
+.sheet {
+	background: #fff;
+	border: 1.5px solid #d6e0db;
+	border-radius: 22px;
+	overflow: hidden;
+}
+.app {
+	color: #192c28;
+	background: #f6f7f5;
+	box-shadow: 0 40px 130px #0006;
+	border-radius: 36px;
+	border: 2px solid #d2e0dc;
+	overflow: hidden;
+}
+.bar {
+	height: 87px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	font-size: 28px;
+	font-weight: 660;
+	border-bottom: 1px solid #d8e3dd;
+	padding: 0 30px;
+}
+.stage {
+	background:
+		radial-gradient(#cbdad6 1.4px, transparent 1.4px) 0 0 / 24px 24px,
+		#f3f8f6;
+	position: relative;
+	overflow: hidden;
+}
+.light {
+	color: #596e68;
+	font-weight: 460;
+	letter-spacing: -0.014em;
+}
+.agent {
+	background: #115c4b;
+	color: white;
+	border-radius: 12px;
+	font-weight: 650;
+}
