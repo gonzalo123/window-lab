@@ -18,6 +18,8 @@ A JPEG.
 
 I called the PoC **Window Lab**. A Rust client captures one window and sends the image to a Python backend. A multimodal model on Amazon Bedrock looks at the image and decides where to click, what to type or which key to press. Then it gets another JPEG.
 
+![Gonzalo watches a tiny robot inspect Calculator screenshots after multiplying 137 by 24 in 14 seconds.](docs/assets/window-lab-cover.png)
+
 I made this [animation with Remotion](video/) to show how it works across two applications. In this example the agent uses Calculator to work out the cost of 48 licenses at $125 each and writes the result in TextEdit.
 
 [![Window Lab multiplying 48 by 125 in Calculator](docs/assets/window-lab.gif)](docs/assets/window-lab.mp4)
