@@ -175,7 +175,9 @@ Suppose I ask the agent to change a customer’s delivery address. I can see the
 
 That’s the bit I’d put in the acceptance test.
 
-So far I’ve only verified Window Lab on **macOS**. I’ve written a Windows adapter, but I haven’t compiled or tested it. I use disposable data. The prompt and the window images used for inference go to Bedrock, and an allowed application can act without asking me to approve each click. There’s more detail in the [setup notes](docs/setup.md) and the [wire protocol](docs/protocol.md).
+I’ve only verified the full demo on **macOS**. The Windows adapter still expects me to select a window by hand. The Rust client now asks the adapter to open an application, so that part of the Windows integration is still pending.
+
+I use disposable data. The prompt and the window images used for inference go to Bedrock, and an allowed application can act without asking me to approve each click. There’s more detail in the [setup notes](docs/setup.md) and the [wire protocol](docs/protocol.md).
 
 For years, whenever someone asked me to integrate two applications, my first question was always the same.
 

@@ -6,7 +6,7 @@
 
 - Python 3.12 or 3.13, uv, Node 24, pnpm 11.1.1 and stable Rust with Cargo. Docker Compose can replace the web and backend toolchains. The launcher still needs Python.
 - macOS 15+ on Apple Silicon with Xcode command line tools. Grant Screen Recording and Accessibility to the terminal or host app running the client in System Settings → Privacy & Security. Run `cargo run --release --locked -- --permissions` in `desktop` to request access. Restart the host app after granting it.
-- Windows 11 x64 24H2+ (not adapted to the application-opening protocol yet, so the Windows helper does not build against this version) with a graphics session, the MSVC Rust toolchain, Visual Studio C++ desktop tools and Windows SDK 10.0.26100 or newer. Run Cargo in an x64 Native Tools command prompt without elevation. Allow Windows Graphics Capture. The helper requires [secondary window exclusion](https://learn.microsoft.com/en-us/uwp/api/windows.graphics.capture.graphicscapturesession.includesecondarywindows?view=winrt-26100).
+- **Windows is experimental.** The helper still expects manual window selection and cannot handle the current `open_app` command. Use macOS for the demo. To work on the adapter, use Windows 11 x64 24H2+, MSVC C++ desktop tools, the MSVC Rust toolchain and Windows SDK 10.0.26100 or newer. The helper requires [secondary window exclusion](https://learn.microsoft.com/en-us/uwp/api/windows.graphics.capture.graphicscapturesession.includesecondarywindows?view=winrt-26100).
 - A local AWS credential chain with access to a Bedrock model or inference profile supporting streamed Converse, tool use and JPEG images inside tool results. The backend uses the [Strands Bedrock provider](https://strandsagents.com/docs/user-guide/concepts/model-providers/amazon-bedrock/). No cloud provisioning is required.
 
 ## Run locally
@@ -22,7 +22,7 @@ export MODEL_ID=eu.anthropic.claude-sonnet-5-5
 python3 run.py
 ```
 
-In Windows PowerShell use the following equivalent.
+For backend development on Windows, the PowerShell equivalent is below.
 
 ```powershell
 $env:AWS_PROFILE = "my-test-profile"
@@ -123,6 +123,6 @@ For a TLS-inspecting proxy, set `PROXY_CA_FILE` to the absolute path of a truste
 | --- | --- | --- |
 | macOS 26.7.3 arm64 | `eu.anthropic.claude-sonnet-5-5` | Native observation, two calculator runs, literal text, Unicode and focus loss |
 | macOS 26.7.3 arm64 | `eu.anthropic.claude-sonnet-4-6` | Bedrock with synthetic tool images only |
-| Windows 11 x64 | None tested | Adapter implemented. Native build and interactive test pending |
+| Windows 11 x64 | None tested | The helper uses the previous selection protocol. Interactive desktop control is unsupported. |
 
 See [verification](verification.md) for tests, expected evidence and scope. See the [wire protocol](protocol.md) for message shapes, authorization and cancellation.
